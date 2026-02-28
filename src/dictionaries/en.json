@@ -1,0 +1,30 @@
+{
+  "header": {
+    "title": "Hi, what kind of assistance do you need?",
+    "searchPlaceholder": "Search for articles...",
+    "faqTitle": "Frequently Asked Questions"
+  },
+  "footer": {
+    "about": "About SWAG",
+    "customerService": "Customer service and assistance",
+    "joinUs": "Join us",
+    "track": "Track",
+    "copy": "© 2026 Grow Shine Services Pvt. Ltd. All Rights Reserved.",
+    "links": {
+      "getToknow": "Get to know SWAG",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "compliance": "2257 Compliance Statement",
+      "faq": "Frequently Asked Questions",
+      "contact": "Contact customer service/Complain about violations",
+      "jobs": "Job opportunities",
+      "partner": "Alliance Partner Program",
+      "creator": "I want to become a creator"
+    }
+  },
+  "common": {
+    "back": "Back",
+    "viewAll": "View all articles",
+    "articlesInThisSection": "articles in this section"
+  }
+}
