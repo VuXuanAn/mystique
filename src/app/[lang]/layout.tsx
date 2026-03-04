@@ -3,9 +3,12 @@ import { Locale } from "@/types";
 import { getAllLocales } from "@/lib/api";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BreadcrumbNav from "@/components/BreadcrumbNav";
 import { notFound } from "next/navigation";
 import "@/app/globals.css";
 import { Roboto } from "next/font/google";
+import { ThemeProvider } from "@/components/ThemeProvider";
+import ConstellationBackground from "@/components/ConstellationBackground";
 
 const roboto = Roboto({
   weight: ["400", "500", "700"],
@@ -63,15 +66,27 @@ export default async function LangLayout({
   }
 
   return (
-    <html lang={lang} className="h-full">
+    <html lang={lang} className="h-full" suppressHydrationWarning>
       <body
         className={`antialiased h-full font-sans bg-white ${roboto.variable}`}
       >
-        <div className="flex container flex-col mx-auto">
-          <Header lang={lang} />
-          <main className="flex-grow">{children}</main>
-          <Footer lang={lang} />
-        </div>
+        <ConstellationBackground >
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          >
+            <div className="flex flex-col min-h-screen mx-auto">
+              <Header lang={lang} />
+              <main className="flex-grow pt-20">
+                <BreadcrumbNav lang={lang} />
+                {children}
+              </main>
+              <Footer lang={lang} />
+            </div>
+          </ThemeProvider>
+        </ConstellationBackground>
       </body>
     </html>
   );

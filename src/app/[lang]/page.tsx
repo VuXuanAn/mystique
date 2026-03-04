@@ -1,7 +1,12 @@
 import { Locale } from "@/types";
 import { getAllLocales } from "@/lib/api";
-
 import { notFound } from "next/navigation";
+import HeroSection from "@/components/homePage/HeroSection";
+import DailyQuoteSection from "@/components/homePage/DailyQuoteSection";
+import TopicsSection from "@/components/homePage/TopicsSection";
+import TestimonialsSection from "@/components/homePage/TestimonialsSection";
+import FAQSection from "@/components/homePage/FAQSection";
+import { getDictionary } from "@/lib/dictionary";
 
 export default async function HomePage({
   params,
@@ -14,24 +19,15 @@ export default async function HomePage({
     notFound();
   }
 
-  return (
-    <div className="mx-auto  py-12 mt-20 ">
-      <div className="grid grid-cols-2">
-        <div className="mt-10  w-3/4 mx-auto">
-          <h1 className="text-left font-bold text-2xl my-10 ">Mystique</h1>
+  const dict = await getDictionary(lang);
 
-          <p>
-            Chào mừng bạn đã đến với nơi giao thoa của những thông điệp từ vũ
-            trụ. Không phải ngẫu nhiên mà bạn dừng chân tại đây. Bạn đang tìm
-            kiếm lời giải đáp cho những trăn trở trong tình yêu, sự nghiệp, hay
-            đơn giản là muốn thấu hiểu chính mình?
-          </p>
-          <p className="mt-4">
-            Hãy thả lỏng tâm trí, hít một hơi thật sâu và để những lá bài tại
-            Mystique soi sáng con đường phía trước của bạn.
-          </p>
-        </div>
-      </div>
+  return (
+    <div className="container mx-auto px-4 py-12 mt-10">
+      <HeroSection lang={lang} dict={dict.home.hero} />
+      <DailyQuoteSection />
+      <TopicsSection dict={dict.home.topics} />
+      <TestimonialsSection dict={dict.home.testimonials} />
+      <FAQSection dict={dict.home.faqs} />
     </div>
   );
 }

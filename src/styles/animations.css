@@ -1,0 +1,35 @@
+@keyframes float-left {
+  0%, 100% { transform: translateX(-60px) translateY(10px) rotate(-15deg); }
+  50% { transform: translateX(-65px) translateY(-10px) rotate(-20deg); }
+}
+
+@keyframes float-center {
+  0%, 100% { transform: translateX(0px) translateY(0px) rotate(0deg); }
+  50% { transform: translateX(0px) translateY(-20px) rotate(5deg); }
+}
+
+@keyframes float-right {
+  0%, 100% { transform: translateX(60px) translateY(10px) rotate(15deg); }
+  50% { transform: translateX(65px) translateY(-10px) rotate(20deg); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.2) rotate(15deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 15px 0px rgba(205, 164, 52, 0.4); }
+  50% { box-shadow: 0 0 30px 5px rgba(205, 164, 52, 0.8); }
+}
+
+.card-left { animation: float-left 6s ease-in-out infinite; }
+.card-center { animation: float-center 5s ease-in-out infinite; }
+.card-right { animation: float-right 7s ease-in-out infinite; }
+
+.star { animation: twinkle 3s ease-in-out infinite; }
+.star-delay-1 { animation-delay: 0.7s; animation-duration: 4s; }
+.star-delay-2 { animation-delay: 1.5s; animation-duration: 2.5s; }
+.star-delay-3 { animation-delay: 2.2s; animation-duration: 5s; }
+.star-delay-4 { animation-delay: 0.3s; animation-duration: 3.5s; }
+.animate-pulse-glow { animation: pulse-glow 3s infinite; }

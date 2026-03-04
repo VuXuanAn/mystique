@@ -60,9 +60,21 @@ const MOCK_DATA: Record<
       },
     ],
     sections: [
-      { id: "11147964068008", categoryId: "11147964068001", title: "Get to know SWAG" },
-      { id: "11147964068009", categoryId: "11147964068001", title: "Free benefits" },
-      { id: "11147964068010", categoryId: "11147964068001", title: "Policy promotion" },
+      {
+        id: "11147964068008",
+        categoryId: "11147964068001",
+        title: "Get to know SWAG",
+      },
+      {
+        id: "11147964068009",
+        categoryId: "11147964068001",
+        title: "Free benefits",
+      },
+      {
+        id: "11147964068010",
+        categoryId: "11147964068001",
+        title: "Policy promotion",
+      },
       { id: "11147964068011", categoryId: "11147964068001", title: "Other" },
       {
         id: "11147964068012",
@@ -331,7 +343,7 @@ const MOCK_DATA: Record<
       },
     ],
   },
-  zh: {
+  vi: {
     categories: [
       {
         id: "11147964068001",
@@ -377,12 +389,24 @@ const MOCK_DATA: Record<
       },
     ],
     sections: [
-      { id: "11147964068008", categoryId: "11147964068001", title: "了解 SWAG" },
+      {
+        id: "11147964068008",
+        categoryId: "11147964068001",
+        title: "了解 SWAG",
+      },
       { id: "11147964068009", categoryId: "11147964068001", title: "免费福利" },
       { id: "11147964068010", categoryId: "11147964068001", title: "政策推广" },
       { id: "11147964068011", categoryId: "11147964068001", title: "其他" },
-      { id: "11147964068012", categoryId: "11147964068002", title: "开始观看视频" },
-      { id: "11147964068013", categoryId: "11147964068002", title: "开始观看直播" },
+      {
+        id: "11147964068012",
+        categoryId: "11147964068002",
+        title: "开始观看视频",
+      },
+      {
+        id: "11147964068013",
+        categoryId: "11147964068002",
+        title: "开始观看直播",
+      },
       {
         id: "11147964068014",
         categoryId: "11147964068002",
@@ -673,6 +697,6 @@ export async function getArticle(
   return Promise.resolve(MOCK_DATA[lang].articles.find((a) => a.id === id));
 }
 export async function getAllLocales(): Promise<Locale[]> {
-  return Promise.resolve(["en", "zh"]);
+  return Promise.resolve(["en", "vi"]);
 }
 export default api;

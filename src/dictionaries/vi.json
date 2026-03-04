@@ -1,0 +1,91 @@
+{
+  "layout": {
+    "header": {
+      "title": "Chào mừng bạn, bạn cần hỗ trợ gì?",
+      "searchPlaceholder": "Tìm kiếm bài viết...",
+      "faqTitle": "Câu hỏi thường gặp"
+    },
+    "footer": {}
+  },
+  "home": {
+    "hero": {
+      "title": "Mystique",
+      "p1": "Chào mừng bạn đã đến với nơi giao thoa của những thông điệp từ vũ trụ. Không phải ngẫu nhiên mà bạn dừng chân tại đây. Bạn đang tìm kiếm lời giải đáp cho những trăn trở trong tình yêu, sự nghiệp, hay đơn giản là muốn thấu hiểu chính mình?",
+      "p2_start": "Hãy thả lỏng tâm trí, hít một hơi thật sâu và để những lá bài tại ",
+      "p2_end": " dẫn lối cho bạn.",
+      "cta": "Bắt đầu trải bài ngay"
+    },
+    "topics": {
+      "title": "Các Chủ Đề Trải Bài",
+      "desc": "Khám phá những thông điệp vũ trụ dành riêng cho bạn qua các chủ đề phổ biến nhất.",
+      "items": [
+        {
+          "title": "Tình yêu & Mối quan hệ",
+          "desc": "Giải mã những khúc mắc trong chuyện tình cảm, tìm hiểu suy nghĩ của người ấy và định hướng tương lai.",
+          "icon": "💖",
+          "link": "/boi-tarot-tinh-yeu"
+        },
+        {
+          "title": "Sự nghiệp & Công việc",
+          "desc": "Định hướng con đường sự nghiệp, khám phá tiềm năng bản thân và vượt qua những khó khăn hiện tại.",
+          "icon": "🚀",
+          "link": "/boi-tarot-su-nghiep"
+        },
+        {
+          "title": "Tài chính & Tiền bạc",
+          "desc": "Dự đoán vận trình tài lộc, nhận lời khuyên về đầu tư và cách quản lý chi tiêu hiệu quả hơn.",
+          "icon": "💰",
+          "link": "/boi-tarot-tai-chinh"
+        },
+        {
+          "title": "Phát triển bản thân",
+          "desc": "Kết nối với bản ngã bên trong, chữa lành tổn thương và tìm ra mục đích sống thực sự của bạn.",
+          "icon": "🌿",
+          "link": "/boi-tarot-ban-than"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Cảm Nhận Từ Người Dùng",
+      "desc": "Những câu chuyện chữa lành và định hướng từ cộng đồng Mystique.",
+      "items": [
+        {
+          "name": "Hương Ly",
+          "role": "Nhân viên văn phòng",
+          "content": "Những trải bài ở đây thực sự giúp mình tĩnh tâm lại sau những quyết định khó khăn. Rất trực quan và những thông điệp mang tính chữa lành cao!",
+          "rating": 5
+        },
+        {
+          "name": "Minh Tuấn",
+          "role": "Freelancer",
+          "content": "Giao diện đẹp, thông điệp lá bài sâu sắc. Mình hay dùng trải bài 3 lá mỗi sáng để định hướng năng lượng cho ngày mới.",
+          "rating": 5
+        },
+        {
+          "name": "Thảo Nguyễn",
+          "role": "Sinh viên",
+          "content": "Phần giải mã chuyện tình cảm rất đúng với hoàn cảnh hiện tại của mình. Cảm ơn Mystique đã mang đến những lời khuyên hữu ích.",
+          "rating": 4
+        }
+      ]
+    },
+    "faqs": {
+      "title": "Câu Hỏi Thường Gặp",
+      "desc": "Những thắc mắc phổ biến về Tarot và cách sử dụng Mystique.",
+      "items": [
+        {
+          "question": "Bói Tarot trực tuyến có chính xác không?",
+          "answer": "Tarot trực tuyến hoạt động dựa trên nguyên tắc của sự đồng thanh tương ứng (Synchronicity). Năng lượng và ý định của bạn khi bốc bài sẽ quyết định kết quả, dù là trải bài vật lý hay trên nền tảng digital."
+        },
+        {
+          "question": "Tôi nên đặt câu hỏi như thế nào cho các lá bài?",
+          "answer": "Hãy đặt các câu hỏi mở, tập trung vào bản thân bạn và hiện tại. Ví dụ, thay vì hỏi 'Khi nào tôi mới có người yêu?', hãy hỏi 'Tôi cần làm gì để sẵn sàng đón nhận một mối quan hệ mới?'."
+        },
+        {
+          "question": "Tôi có thể xem lại kết quả trải bài cũ không?",
+          "answer": "Có, hệ thống sẽ lưu lại lịch sử trải bài của bạn nếu bạn đã đăng ký tài khoản và đăng nhập vào Mystique."
+        }
+      ]
+    }
+  }
+}
